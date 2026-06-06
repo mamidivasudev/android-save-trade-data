@@ -1,0 +1,34 @@
+name: save_t_data
+description: "A Trading Tracker App"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  # Added dependencies based on imports
+  fluttertoast: ^9.0.0
+  intl: ^0.20.2
+  saf_stream: ^0.12.3
+  saf_util: ^0.11.0
+  shared_preferences: ^2.5.4
+  pdf: ^3.11.3
+  printing: ^5.14.2
+  share_plus: ^12.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+  # Assets used in the app (ensure these files exist in /assets directory)
+  assets:
+    - assets/
